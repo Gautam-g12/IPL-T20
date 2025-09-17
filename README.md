@@ -1,12 +1,38 @@
-# React + Vite
+🏏 IPL-T20 Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Vite powered IPL clone project that showcases IPL teams, players, and match details in a modern, interactive UI. Built with reusable components, responsive design, and optimized for performance.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+⚡ Fast development with Vite
 
-## Expanding the ESLint configuration
+🎨 Modern UI using React components
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📱 Fully responsive design (mobile & desktop)
+
+🔄 Dynamic rendering of teams and players
+
+📊 Option to add live stats, scoreboards & leaderboards
+
+🧩 Clean project structure with ESLint
+⚙️ Installation & Setup
+
+Clone the repo
+
+git clone https://github.com/Gautam-g12/IPL-T20.git
+cd IPL-T20
+
+
+Install dependencies
+
+npm install
+
+
+Run the project
+
+npm run dev
+
+
+Build for production
+
+npm run build
